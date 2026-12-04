@@ -48,11 +48,7 @@
 ## Contribution Snake
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ricky5932TW/ricky5932TW/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ricky5932TW/ricky5932TW/output/github-snake.svg" />
-    <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/ricky5932TW/ricky5932TW/output/github-snake.svg" width="100%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/ricky5932TW/ricky5932TW/output/github-snake.gif" alt="Animated snake eating my GitHub contribution graph" width="100%" />
 </div>
 
 ## Connect

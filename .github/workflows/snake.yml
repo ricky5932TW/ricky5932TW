@@ -25,6 +25,7 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.gif?color_snake=lime
 
       - name: Publish snake images
         uses: crazy-max/ghaction-github-pages@v4
