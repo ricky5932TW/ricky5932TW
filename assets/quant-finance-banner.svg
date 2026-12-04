@@ -1,53 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#07131F"/>
-      <stop offset="1" stop-color="#102B35"/>
-    </linearGradient>
-    <linearGradient id="line" x1="690" y1="245" x2="1120" y2="70" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#52D6A0"/>
-      <stop offset="1" stop-color="#C5F36B"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(280 0 0 220 1010 100)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#36C99A" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#36C99A" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" stroke="#A2D8CC" stroke-opacity=".075"/>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#D8C300" stroke-opacity=".055"/>
     </pattern>
+    <linearGradient id="chart" x1="760" y1="250" x2="1135" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9E9200"/>
+      <stop offset="1" stop-color="#FFE500"/>
+    </linearGradient>
     <style>
-      .chart { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 3s ease-out forwards, breathe 4s ease-in-out 3s infinite; }
-      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
-      .pulse:nth-of-type(2) { animation-delay: .35s; }
-      .pulse:nth-of-type(3) { animation-delay: .7s; }
-      .pulse:nth-of-type(4) { animation-delay: 1.05s; }
-      .scan { animation: scan 5s ease-in-out infinite; }
+      .signal { stroke-dasharray: 760; stroke-dashoffset: 760; animation: draw 2.8s ease-out forwards, flicker 5s ease-in-out 2.8s infinite; }
+      .cursor { animation: blink 1s steps(2, start) infinite; }
+      .point { transform-box: fill-box; transform-origin: center; animation: point 1.8s ease-in-out infinite; }
+      .point:nth-of-type(2) { animation-delay: .3s; }
+      .point:nth-of-type(3) { animation-delay: .6s; }
+      .point:nth-of-type(4) { animation-delay: .9s; }
       @keyframes draw { to { stroke-dashoffset: 0; } }
-      @keyframes breathe { 50% { opacity: .66; } }
-      @keyframes pulse { 50% { opacity: .55; transform: scale(1.7); } }
-      @keyframes scan { 0%, 100% { transform: translateX(0); opacity: .1; } 50% { transform: translateX(390px); opacity: .45; } }
+      @keyframes flicker { 50% { opacity: .7; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes point { 50% { opacity: .5; transform: scale(1.6); } }
       @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
     </style>
   </defs>
-  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
-  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
-  <text x="64" y="67" fill="#8CE2BB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">RESEARCH  /  MARKETS  /  PRODUCTS</text>
-  <text x="60" y="145" fill="#F3F8F5" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="700" letter-spacing="-2">QUANTITATIVE</text>
-  <text x="62" y="207" fill="#C5F36B" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="5">FINANCE</text>
-  <text x="64" y="248" fill="#B8CBC8" font-family="Arial, Helvetica, sans-serif" font-size="17">Research  ·  Portfolio systems  ·  Financial products</text>
-  <g opacity=".38" stroke="#8CB7AE" stroke-width="1">
-    <path d="M690 250H1140"/><path d="M690 205H1140"/><path d="M690 160H1140"/><path d="M690 115H1140"/>
+  <rect width="1200" height="320" fill="#080909"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="1200" height="4" fill="#FFE500"/>
+  <rect x="1" y="1" width="1198" height="318" stroke="#49420A" stroke-width="2"/>
+
+  <rect x="32" y="24" width="8" height="8" fill="#FFE500"/>
+  <text x="52" y="33" fill="#FFE500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2">CYS / QUANT RESEARCH TERMINAL</text>
+  <text x="1168" y="33" text-anchor="end" fill="#A8A68A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1">MARKETS  /  MODELS  /  PORTFOLIOS</text>
+  <path d="M32 50H1168" stroke="#625900" stroke-width="1"/>
+
+  <text x="46" y="129" fill="#F2F0D8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="54" font-weight="700" letter-spacing="-2">QUANT</text>
+  <text x="46" y="190" fill="#FFE500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="54" font-weight="700" letter-spacing="-2">FINANCE</text>
+  <rect x="52" y="211" width="8" height="16" fill="#FFE500" class="cursor"/>
+  <text x="72" y="224" fill="#B8B79E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing=".7">RESEARCH  /  PORTFOLIO SYSTEMS  /  FINANCIAL PRODUCTS</text>
+  <path d="M46 251H574" stroke="#625900"/>
+  <text x="46" y="279" fill="#898875" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1">PROFILE : CYS</text>
+  <text x="574" y="279" text-anchor="end" fill="#898875" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1">RESEARCH  ·  ALLOCATION  ·  TOOLS</text>
+
+  <path d="M612 68V288" stroke="#625900"/>
+  <rect x="638" y="66" width="530" height="222" fill="#0B0C08" stroke="#514900"/>
+  <rect x="638" y="66" width="530" height="29" fill="#171706"/>
+  <text x="654" y="85" fill="#FFE500" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.5">MODEL / SIGNAL OVERVIEW</text>
+  <text x="1152" y="85" text-anchor="end" fill="#898875" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">VISUALIZATION</text>
+  <g stroke="#6B6200" stroke-opacity=".38" stroke-width="1">
+    <path d="M654 130H1152"/><path d="M654 166H1152"/><path d="M654 202H1152"/><path d="M654 238H1152"/>
+    <path d="M754 108V252"/><path d="M854 108V252"/><path d="M954 108V252"/><path d="M1054 108V252"/>
   </g>
-  <rect class="scan" x="704" y="55" width="2" height="200" fill="#C5F36B" opacity=".2"/>
-  <path class="chart" d="M704 225L760 206L805 214L856 166L901 179L950 125L994 143L1042 92L1080 111L1135 66" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#C5F36B" stroke="#102B35" stroke-width="4">
-    <circle class="pulse" cx="856" cy="166" r="6"/><circle class="pulse" cx="950" cy="125" r="6"/><circle class="pulse" cx="1042" cy="92" r="6"/><circle class="pulse" cx="1135" cy="66" r="7"/>
+  <path d="M654 225L704 214L748 220L798 181L842 193L892 153L938 166L990 127L1034 143L1086 111L1152 119" stroke="url(#chart)" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter" class="signal"/>
+  <g fill="#FFE500">
+    <rect x="795" y="178" width="6" height="6" class="point"/><rect x="889" y="150" width="6" height="6" class="point"/><rect x="987" y="124" width="6" height="6" class="point"/><rect x="1083" y="108" width="6" height="6" class="point"/>
   </g>
-  <rect x="704" y="272" width="116" height="25" rx="12.5" fill="#173A3A"/>
-  <text x="762" y="289" fill="#A8E8C6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">RESEARCH</text>
-  <rect x="832" y="272" width="126" height="25" rx="12.5" fill="#173A3A"/>
-  <text x="895" y="289" fill="#A8E8C6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">ALLOCATION</text>
-  <rect x="970" y="272" width="112" height="25" rx="12.5" fill="#173A3A"/>
-  <text x="1026" y="289" fill="#A8E8C6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">PRODUCTS</text>
+  <path d="M638 260H1168" stroke="#514900"/>
+  <text x="654" y="278" fill="#B6B28A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">FACTOR RESEARCH</text>
+  <text x="904" y="278" text-anchor="middle" fill="#B6B28A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">RISK ANALYSIS</text>
+  <text x="1152" y="278" text-anchor="end" fill="#B6B28A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">ALLOCATION</text>
 </svg>
