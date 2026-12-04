@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/quant-finance-banner.svg" alt="CYS — quantitative finance, research, portfolio systems, and financial products" width="100%" />
+  <img src="assets/terminal-hero.svg" alt="CYS quantitative finance terminal, research, portfolio systems, and financial products" width="100%" />
   <br />
   <h1>CYS · Quantitative Finance &amp; Financial Products</h1>
   <p>量化研究 × 投資組合系統 × 金融產品工程</p>
