@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07131F"/>
+      <stop offset="1" stop-color="#102B35"/>
+    </linearGradient>
+    <linearGradient id="line" x1="690" y1="245" x2="1120" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#52D6A0"/>
+      <stop offset="1" stop-color="#C5F36B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(280 0 0 220 1010 100)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36C99A" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#36C99A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#A2D8CC" stroke-opacity=".075"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+  <path d="M0 278H1200" stroke="#A2D8CC" stroke-opacity=".12"/>
+  <text x="64" y="67" fill="#8CE2BB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">WORLDQUANT BRAIN  /  RESEARCH CONSULTANT</text>
+  <text x="60" y="145" fill="#F3F8F5" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="700" letter-spacing="-2">QUANTITATIVE</text>
+  <text x="62" y="207" fill="#C5F36B" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="5">FINANCE</text>
+  <text x="64" y="248" fill="#B8CBC8" font-family="Arial, Helvetica, sans-serif" font-size="17">Research  ·  Portfolio systems  ·  Financial products</text>
+  <g opacity=".38" stroke="#8CB7AE" stroke-width="1">
+    <path d="M690 250H1140"/><path d="M690 205H1140"/><path d="M690 160H1140"/><path d="M690 115H1140"/>
+  </g>
+  <path d="M704 225L760 206L805 214L856 166L901 179L950 125L994 143L1042 92L1080 111L1135 66" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#C5F36B" stroke="#102B35" stroke-width="4">
+    <circle cx="856" cy="166" r="6"/><circle cx="950" cy="125" r="6"/><circle cx="1042" cy="92" r="6"/><circle cx="1135" cy="66" r="7"/>
+  </g>
+  <rect x="704" y="272" width="116" height="25" rx="12.5" fill="#173A3A"/>
+  <text x="762" y="289" fill="#A8E8C6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">RESEARCH</text>
+  <rect x="832" y="272" width="126" height="25" rx="12.5" fill="#173A3A"/>
+  <text x="895" y="289" fill="#A8E8C6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">ALLOCATION</text>
+  <rect x="970" y="272" width="112" height="25" rx="12.5" fill="#173A3A"/>
+  <text x="1026" y="289" fill="#A8E8C6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">PRODUCTS</text>
+</svg>
