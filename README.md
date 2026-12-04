@@ -1,8 +1,8 @@
 <div align="center">
   <img src="assets/quant-finance-banner.svg" alt="CYS — quantitative finance, research, portfolio systems, and financial products" width="100%" />
   <br />
-  <h1>CYS · Quantitative Research &amp; Financial Products</h1>
-  <p><strong>WorldQuant Brain Research Consultant</strong><br />量化研究 × 投資組合系統 × 金融產品工程</p>
+  <h1>CYS · Quantitative Finance &amp; Financial Products</h1>
+  <p>量化研究 × 投資組合系統 × 金融產品工程</p>
   <p>
     <a href="https://www.kaggle.com/ricky5932"><img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile" /></a>
     <a href="https://github.com/ricky5932TW?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
@@ -45,6 +45,16 @@
     </td>
   </tr>
 </table>
+
+## Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ricky5932TW/ricky5932TW/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ricky5932TW/ricky5932TW/output/github-snake.svg" />
+    <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/ricky5932TW/ricky5932TW/output/github-snake.svg" width="100%" />
+  </picture>
+</div>
 
 ## Connect
 

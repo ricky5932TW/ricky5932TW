@@ -15,21 +15,34 @@
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" stroke="#A2D8CC" stroke-opacity=".075"/>
     </pattern>
+    <style>
+      .chart { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 3s ease-out forwards, breathe 4s ease-in-out 3s infinite; }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+      .pulse:nth-of-type(2) { animation-delay: .35s; }
+      .pulse:nth-of-type(3) { animation-delay: .7s; }
+      .pulse:nth-of-type(4) { animation-delay: 1.05s; }
+      .scan { animation: scan 5s ease-in-out infinite; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes breathe { 50% { opacity: .66; } }
+      @keyframes pulse { 50% { opacity: .55; transform: scale(1.7); } }
+      @keyframes scan { 0%, 100% { transform: translateX(0); opacity: .1; } 50% { transform: translateX(390px); opacity: .45; } }
+      @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+    </style>
   </defs>
   <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
   <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
   <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
-  <path d="M0 278H1200" stroke="#A2D8CC" stroke-opacity=".12"/>
-  <text x="64" y="67" fill="#8CE2BB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">WORLDQUANT BRAIN  /  RESEARCH CONSULTANT</text>
+  <text x="64" y="67" fill="#8CE2BB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">RESEARCH  /  MARKETS  /  PRODUCTS</text>
   <text x="60" y="145" fill="#F3F8F5" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="700" letter-spacing="-2">QUANTITATIVE</text>
   <text x="62" y="207" fill="#C5F36B" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="5">FINANCE</text>
   <text x="64" y="248" fill="#B8CBC8" font-family="Arial, Helvetica, sans-serif" font-size="17">Research  ·  Portfolio systems  ·  Financial products</text>
   <g opacity=".38" stroke="#8CB7AE" stroke-width="1">
     <path d="M690 250H1140"/><path d="M690 205H1140"/><path d="M690 160H1140"/><path d="M690 115H1140"/>
   </g>
-  <path d="M704 225L760 206L805 214L856 166L901 179L950 125L994 143L1042 92L1080 111L1135 66" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="scan" x="704" y="55" width="2" height="200" fill="#C5F36B" opacity=".2"/>
+  <path class="chart" d="M704 225L760 206L805 214L856 166L901 179L950 125L994 143L1042 92L1080 111L1135 66" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <g fill="#C5F36B" stroke="#102B35" stroke-width="4">
-    <circle cx="856" cy="166" r="6"/><circle cx="950" cy="125" r="6"/><circle cx="1042" cy="92" r="6"/><circle cx="1135" cy="66" r="7"/>
+    <circle class="pulse" cx="856" cy="166" r="6"/><circle class="pulse" cx="950" cy="125" r="6"/><circle class="pulse" cx="1042" cy="92" r="6"/><circle class="pulse" cx="1135" cy="66" r="7"/>
   </g>
   <rect x="704" y="272" width="116" height="25" rx="12.5" fill="#173A3A"/>
   <text x="762" y="289" fill="#A8E8C6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">RESEARCH</text>
