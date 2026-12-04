@@ -8,7 +8,6 @@
     <a href="https://github.com/ricky5932TW?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
     <img src="https://img.shields.io/badge/Focus-Quant%20Finance-52D6A0?style=for-the-badge" alt="Quantitative finance" />
   </p>
-  <p>把研究問題轉成可檢視的分析，再把分析落地為清楚、實用的金融工具。</p>
 </div>
 
 ## Research & Product Focus
