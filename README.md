@@ -33,9 +33,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ricky5932TW/diamond-hand">Diamond Hand</a></h3>
-      <p>投資研究工作流程：把逐字稿與研究筆記連結到估值區間、進場價位、風險及論點失效條件。</p>
-      <p><sub>Investment research · Valuation · Risk framing</sub></p>
+      <h3>🚧 進行中的專案</h3>
+      <p><b>1. AI Investing Crew</b></p>
+      <p><b>2. Game-Theoretic Optimal Loan Pricing</b></p>
+      <p><sub style="color: #6e7681;">Investment research · Valuation · Risk framing</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://www.kaggle.com/ricky5932">Kaggle</a></h3>
