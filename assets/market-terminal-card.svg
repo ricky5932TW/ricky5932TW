@@ -4,8 +4,8 @@
       <circle cx="1" cy="1" r="1" fill="#141413" fill-opacity=".04"/>
     </pattern>
     <style>
-      .trend-main { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-out .2s forwards; }
-      .trend-alt { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-out .45s forwards; }
+      .trend-main { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-in-out .2s infinite alternate; }
+      .trend-alt { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-in-out .45s infinite alternate; }
       .dot { animation: pulse 2.4s ease-in-out infinite; }
       @keyframes draw { to { stroke-dashoffset: 0; } }
       @keyframes pulse { 50% { opacity: .35; } }
@@ -23,8 +23,8 @@
   <text x="64" y="240" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="19" font-weight="400">AI 預測 · 蒙地卡羅 · 多市場部位</text>
   <text x="64" y="272" fill="rgba(20, 20, 19, .56)" font-family="'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.16em">PYTHON / FORECASTING / MULTI-MARKET</text>
   <path d="M64 292H128" stroke="rgba(20, 20, 19, .14)" stroke-width="1"/>
-  <path class="trend-alt" pathLength="100" d="M576 152L640 136L704 144L768 120L800 112" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
-  <path class="trend-alt" pathLength="100" d="M576 256L640 240L704 248L768 224L800 216" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
-  <path class="trend-main" pathLength="100" d="M576 216L632 176L696 192L760 144L800 128" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
+  <path class="trend-alt" pathLength="100" d="M576 152L640 136L704 144L768 120L800 112" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
+  <path class="trend-alt" pathLength="100" d="M576 256L640 240L704 248L768 224L800 216" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
+  <path class="trend-main" pathLength="100" d="M576 216L632 176L696 192L760 144L800 128" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
   <circle class="dot" cx="800" cy="128" r="5" fill="#b83218"/>
 </svg>

@@ -4,7 +4,7 @@
       <circle cx="1" cy="1" r="1" fill="#141413" fill-opacity=".04"/>
     </pattern>
     <style>
-      .motif { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-out .2s forwards; }
+      .motif { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-in-out .2s infinite alternate; }
       .dot { animation: pulse 2.4s ease-in-out infinite; }
       @keyframes draw { to { stroke-dashoffset: 0; } }
       @keyframes pulse { 50% { opacity: .35; } }
@@ -22,7 +22,8 @@
   <text x="64" y="252" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="21" font-weight="400">台股借券利率推論 × 借貸定價研究</text>
   <text x="64" y="300" fill="rgba(20, 20, 19, .56)" font-family="'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="0.16em">SBL ASK RATE / LOAN PRICING</text>
   <text x="64" y="344" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="21" font-weight="400">● 進行中</text>
-  <path class="motif" pathLength="100" d="M128 432L384 464L512 480L752 480" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
-  <path class="motif" pathLength="100" d="M128 528L384 496L512 480" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
-  <circle class="dot" cx="512" cy="480" r="6" fill="#b83218"/>
+  <path d="M440 408V552" stroke="rgba(20, 20, 19, .14)" stroke-width="1"/>
+  <path class="motif" pathLength="100" d="M104 416H184V448H264V480H336V512H408V544" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
+  <path class="motif" pathLength="100" d="M776 416H696V448H616V480H544V512H472V544" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
+  <circle class="dot" cx="456" cy="512" r="6" fill="#b83218"/>
 </svg>

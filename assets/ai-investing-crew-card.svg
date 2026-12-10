@@ -4,7 +4,7 @@
       <circle cx="1" cy="1" r="1" fill="#141413" fill-opacity=".04"/>
     </pattern>
     <style>
-      .motif { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-out .2s forwards; }
+      .motif { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-in-out .2s infinite alternate; }
       .dot { animation: pulse 2.4s ease-in-out infinite; }
       @keyframes draw { to { stroke-dashoffset: 0; } }
       @keyframes pulse { 50% { opacity: .35; } }
@@ -22,8 +22,8 @@
   <text x="64" y="252" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="21" font-weight="400">估值 · 風險框架</text>
   <text x="64" y="300" fill="rgba(20, 20, 19, .56)" font-family="'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="0.16em">VALUATION / RISK FRAMING</text>
   <text x="64" y="344" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="21" font-weight="400">● 進行中</text>
-  <path class="motif" pathLength="100" d="M128 416L640 480" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
-  <path class="motif" pathLength="100" d="M128 480L640 480" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
-  <path class="motif" pathLength="100" d="M128 544L640 480" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
+  <path class="motif" pathLength="100" d="M128 416L640 480" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
+  <path class="motif" pathLength="100" d="M128 480L640 480" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
+  <path class="motif" pathLength="100" d="M128 544L640 480" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
   <circle class="dot" cx="640" cy="480" r="6" fill="#b83218"/>
 </svg>

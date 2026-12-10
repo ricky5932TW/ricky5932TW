@@ -4,9 +4,9 @@
       <circle cx="1" cy="1" r="1" fill="#141413" fill-opacity=".04"/>
     </pattern>
     <style>
-      .seg-a { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-out .2s forwards; }
-      .seg-b { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-out .6s forwards; }
-      .seg-c { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-out 1s forwards; }
+      .seg-a { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-in-out .2s infinite alternate; }
+      .seg-b { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-in-out .6s infinite alternate; }
+      .seg-c { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-in-out 1s infinite alternate; }
       .gap-dot { animation: pulse 2.4s ease-in-out infinite; }
       @keyframes draw { to { stroke-dashoffset: 0; } }
       @keyframes pulse { 50% { opacity: .35; } }
@@ -24,8 +24,8 @@
   <text x="64" y="240" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="19" font-weight="400">對照目標配置 · 試算再平衡差額</text>
   <text x="64" y="272" fill="rgba(20, 20, 19, .56)" font-family="'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.16em">LOCAL-FIRST / REBALANCING</text>
   <path d="M64 292H128" stroke="rgba(20, 20, 19, .14)" stroke-width="1"/>
-  <path class="seg-a" pathLength="100" d="M684 92A84 84 0 0 1 768 176" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
-  <path class="seg-b" pathLength="100" d="M768 176A84 84 0 0 1 684 260" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
-  <path class="seg-c" pathLength="100" d="M684 260A84 84 0 0 1 600 176" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
+  <path class="seg-a" pathLength="100" d="M684 92A84 84 0 0 1 768 176" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
+  <path class="seg-b" pathLength="100" d="M768 176A84 84 0 0 1 684 260" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
+  <path class="seg-c" pathLength="100" d="M684 260A84 84 0 0 1 600 176" stroke="rgba(20, 20, 19, .5)" stroke-width="2" stroke-linecap="square"/>
   <circle class="gap-dot" cx="625" cy="117" r="5" fill="#b83218"/>
 </svg>
