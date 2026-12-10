@@ -16,15 +16,15 @@
   <rect width="880" height="352" fill="url(#dots6)"/>
   <rect x="24" y="24" width="832" height="304" stroke="rgba(20, 20, 19, .14)" stroke-width="1"/>
   <rect x="544" y="56" width="280" height="240" fill="#e4dfd4" stroke="rgba(20, 20, 19, .14)" stroke-width="1"/>
-  <rect x="64" y="92" width="8" height="8" fill="#b83218"/>
-  <text x="64" y="124" fill="rgba(20, 20, 19, .56)" font-family="'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.16em">CROSS-ASSET · DECISION TERMINAL</text>
-  <text x="64" y="164" fill="#141413" font-family="Georgia, 'Noto Serif TC', 'Songti TC', serif" font-size="24" font-weight="400">Market Terminal</text>
-  <text x="64" y="200" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="16" font-weight="400">跨資產市場研究與決策終端</text>
-  <text x="64" y="224" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="16" font-weight="400">AI 預測 · 蒙地卡羅 · 多市場部位</text>
-  <text x="64" y="260" fill="rgba(20, 20, 19, .56)" font-family="'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.16em">PYTHON / FORECASTING / MULTI-MARKET</text>
-  <path d="M64 284H128" stroke="rgba(20, 20, 19, .14)" stroke-width="1"/>
+  <rect x="64" y="90" width="10" height="10" fill="#b83218"/>
+  <text x="64" y="128" fill="rgba(20, 20, 19, .56)" font-family="'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.16em">CROSS-ASSET · DECISION TERMINAL</text>
+  <text x="64" y="174" fill="#141413" font-family="Georgia, 'Noto Serif TC', 'Songti TC', serif" font-size="30" font-weight="400">Market Terminal</text>
+  <text x="64" y="212" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="19" font-weight="400">跨資產市場研究與決策終端</text>
+  <text x="64" y="240" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="19" font-weight="400">AI 預測 · 蒙地卡羅 · 多市場部位</text>
+  <text x="64" y="272" fill="rgba(20, 20, 19, .56)" font-family="'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.16em">PYTHON / FORECASTING / MULTI-MARKET</text>
+  <path d="M64 292H128" stroke="rgba(20, 20, 19, .14)" stroke-width="1"/>
   <path class="trend-alt" pathLength="100" d="M576 152L640 136L704 144L768 120L800 112" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
   <path class="trend-alt" pathLength="100" d="M576 256L640 240L704 248L768 224L800 216" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
   <path class="trend-main" pathLength="100" d="M576 216L632 176L696 192L760 144L800 128" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
-  <circle class="dot" cx="800" cy="128" r="4" fill="#b83218"/>
+  <circle class="dot" cx="800" cy="128" r="5" fill="#b83218"/>
 </svg>
