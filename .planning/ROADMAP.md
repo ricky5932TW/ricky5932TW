@@ -14,7 +14,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: UI 美學基礎與極簡動態 Hero** - 建立 Portfolio Compass UI 美學規範並以全新極簡 Hero SVG 取代既有終端風主視覺 (completed 2026-12-10)
 - [x] **Phase 2: 主力專案動態 SVG 預覽卡** - 為 Market Terminal 與 Portfolio Compass 打造具微動畫、可點擊的極簡 SVG 預覽卡 (completed 2026-12-10)
-- [ ] **Phase 3: 次要專案層級、README 重構與 GitHub 渲染驗證** - 補齊進行中專案與 Kaggle 次要呈現、移除 Contribution Snake 並完成全頁排版與 Camo 合規驗證
+- [x] **Phase 3: 次要專案層級、README 重構與 GitHub 渲染驗證** - 補齊進行中專案與 Kaggle 次要呈現、移除 Contribution Snake 並完成全頁排版與 Camo 合規驗證 (completed 2026-12-10)
 
 ## Phase Details
 
@@ -64,4 +64,4 @@ Phases execute in numeric order: 1 → 2 → 3
 |-------|----------------|--------|-----------|
 | 1. UI 美學基礎與極簡動態 Hero | 1/1 | Complete    | 2026-12-10 |
 | 2. 主力專案動態 SVG 預覽卡 | 1/1 | Complete    | 2026-12-10 |
-| 3. 次要專案層級、README 重構與 GitHub 渲染驗證 | 0/TBD | Not started | - |
+| 3. 次要專案層級、README 重構與 GitHub 渲染驗證 | 1/1 | Complete    | 2026-12-10 |

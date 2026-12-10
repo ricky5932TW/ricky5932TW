@@ -1,19 +1,18 @@
 ---
 gsd_state_version: "1.0"
 current_phase: 3
-current_phase_name: 次要專案層級、README 重構與 GitHub 渲染驗證
-status: executing
-stopped_at: Phase 2 complete, ready to plan Phase 3
-last_updated: "2026-12-10T10:56:43.524Z"
+status: completed
+stopped_at: Phase 3 complete — all phases complete
+last_updated: "2026-12-10T11:05:30.641Z"
 last_activity: 2026-12-10
-last_activity_desc: Phase 3 execution started
-state_head: 3053040404fe5d44c63c1a49fea908f1c2a22a4a
+last_activity_desc: Phase 3 complete
+state_head: 4558e0ec962071add2df76225411b0c30ad8d035
 progress:
   total_phases: 3
-  completed_phases: 2
+  completed_phases: 3
   total_plans: 3
-  completed_plans: 2
-  percent: 67
+  completed_plans: 3
+  percent: 100
 ---
 
 # Project State
@@ -23,21 +22,21 @@ progress:
 See: .planning/PROJECT.md (updated 2026-12-10)
 
 **Core value:** 在純 GitHub README 的環境限制下，以一致的 Portfolio Compass 極簡 UI 美學與動態 SVG 預覽卡，讓訪客一眼看懂 CYS 在量化研究、投資組合系統與金融產品工程上的代表作品與專業定位。
-**Current focus:** Phase 3 — 次要專案層級、README 重構與 GitHub 渲染驗證
+**Current focus:** Milestone lifecycle（audit → complete → cleanup）
 
 ## Current Position
 
-Phase: 3 (次要專案層級、README 重構與 GitHub 渲染驗證) — EXECUTING
-Plan: 1 of 1
-Status: Executing Phase 3
-Last activity: 2026-12-10 — Phase 3 execution started
+Phase: 3
+Plan: Not started
+Status: All phases complete
+Last activity: 2026-12-10 — Phase 3 complete
 
-Progress: [███████░░░] 67%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 2
+- Total plans completed: 3
 - Average duration: -
 - Total execution time: 0 hours
 
@@ -47,6 +46,7 @@ Progress: [███████░░░] 67%
 |-------|-------|-------|----------|
 | 1 | 1 | - | - |
 | 2 | 1 | - | - |
+| 3 | 1 | - | - |
 
 **Recent Trend:**
 - Last 5 plans: -
@@ -66,6 +66,7 @@ Recent decisions affecting current work:
 - [Phase 1]: UI-SPEC tokens 鎖定（Paper `#ece8df`、`#b83218` accent 僅 3 處、frame inset 24px、字體 48/24/16/11px），Phases 2–3 必須重用不得重定義
 - [Phase 1]: Hero 就地覆寫 `assets/terminal-hero.svg` 同路徑（live raw hash 驗證通過）；GitHub sanitizer 會剝除 CTA span style，箭頭降級為預設連結色屬可接受行為
 - [Phase 2]: 預覽卡堆疊全寬、MT 880×560 加權／PC 880×495、統一整卡可點（HTML 包覆）、PC 整卡連線上展示＋卡下 repo 備援（owner ratify）
+- [Phase 3]: Toolbox 四卡全卡牌化（● 狀態符號、佔位錨點先行）、README 移除舊表格/徽章/H1 副標/Snake 區塊與 workflow/Connect 區，頁尾補 GitHub 文字連結
 
 ### Pending Todos
 
@@ -87,6 +88,6 @@ Items acknowledged and deferred at milestone close, most recent first:
 
 ## Session Continuity
 
-Last session: 2026-12-10T10:46:00Z
-Stopped at: Phase 2 complete, ready to plan Phase 3
+Last session: 2026-12-10T11:05:22Z
+Stopped at: Phase 3 complete — all phases complete
 Resume file: None

@@ -23,14 +23,14 @@ Requirements for initial release. Each maps to roadmap phases.
 
 - [x] **CARD-01**: 訪客可在主頁透過具微動畫的動態 SVG 預覽卡瀏覽主力專案 `Market Terminal`，清楚呈現其定位、核心能力與 repo 連結
 - [x] **CARD-02**: 訪客可在主頁透過具微動畫的動態 SVG 預覽卡瀏覽主力專案 `Portfolio Compass · 持倉羅盤`，清楚呈現其定位、核心能力、repo 與線上展示連結
-- [ ] **CARD-03**: 訪客可在次要區塊以精簡一致的極簡視覺樣式瀏覽進行中專案（`AI Investing Crew`、`Game-Theoretic Optimal Loan Pricing`）與 `Kaggle` 個人頁入口，與主力專案形成明確主次層級
+- [x] **CARD-03**: 訪客可在次要區塊以精簡一致的極簡視覺樣式瀏覽進行中專案（`AI Investing Crew`、`Game-Theoretic Optimal Loan Pricing`）與 `Kaggle` 個人頁入口，與主力專案形成明確主次層級
 - [x] **CARD-04**: 每張專案預覽卡皆可點擊直接導向對應 GitHub repository、線上展示頁或 Kaggle 個人頁，且附有有意義的 `alt` 文字
 
 ### README Structure & Cleanup
 
-- [ ] **READ-01**: 重構 `README.md` 整體排版為現代極簡產品風，移除 Contribution Snake 區塊與多餘預設徽章雜訊，聚焦個人定位、代表專案與聯絡入口
-- [ ] **READ-02**: 保留簡潔的研究與產品焦點說明、聯絡連結（GitHub、Kaggle）以及底部的非投資建議免責聲明
-- [ ] **READ-03**: 所有 SVG 資產與 HTML 標籤皆符合 GitHub Profile README 與 Camo 圖片代理規範，不使用外部腳本、內嵌 JavaScript 或會被 GitHub 過濾的樣式屬性
+- [x] **READ-01**: 重構 `README.md` 整體排版為現代極簡產品風，移除 Contribution Snake 區塊與多餘預設徽章雜訊，聚焦個人定位、代表專案與聯絡入口
+- [x] **READ-02**: 保留簡潔的研究與產品焦點說明、聯絡連結（GitHub、Kaggle）以及底部的非投資建議免責聲明
+- [x] **READ-03**: 所有 SVG 資產與 HTML 標籤皆符合 GitHub Profile README 與 Camo 圖片代理規範，不使用外部腳本、內嵌 JavaScript 或會被 GitHub 過濾的樣式屬性
 
 ## v2 Requirements
 
@@ -67,11 +67,11 @@ Which phases cover which requirements. Updated during roadmap creation.
 | HERO-03 | Phase 1 | Complete |
 | CARD-01 | Phase 2 | Complete |
 | CARD-02 | Phase 2 | Complete |
-| CARD-03 | Phase 3 | Pending |
+| CARD-03 | Phase 3 | Complete |
 | CARD-04 | Phase 2 | Complete |
-| READ-01 | Phase 3 | Pending |
-| READ-02 | Phase 3 | Pending |
-| READ-03 | Phase 3 | Pending |
+| READ-01 | Phase 3 | Complete |
+| READ-02 | Phase 3 | Complete |
+| READ-03 | Phase 3 | Complete |
 
 **Coverage:**
 - v1 requirements: 13 total
