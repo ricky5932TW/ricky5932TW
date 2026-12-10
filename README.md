@@ -23,6 +23,10 @@
 
 <p><a href="https://github.com/ricky5932TW/market-terminal">Market Terminal — GitHub repository</a></p>
 
+<p><a href="https://ricky5932tw.github.io/portfolio-compass/"><img src="assets/portfolio-compass-card.svg" alt="Portfolio Compass 持倉羅盤預覽卡：本機優先多市場投資組合儀表板，整理持倉並對照目標配置試算再平衡差額，附線上展示" width="100%" /></a></p>
+
+<p><a href="https://github.com/ricky5932TW/portfolio-compass">Portfolio Compass · 持倉羅盤 — GitHub repository</a></p>
+
 <table>
   <tr>
     <td width="50%" valign="top">

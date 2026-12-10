@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="495" viewBox="0 0 880 495" fill="none">
+  <defs>
+    <pattern id="dots6" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#141413" fill-opacity=".04"/>
+    </pattern>
+    <style>
+      .seg-a { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-out .2s forwards; }
+      .seg-b { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-out .6s forwards; }
+      .seg-c { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 1.2s ease-out 1s forwards; }
+      .gap-dot { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes pulse { 50% { opacity: .35; } }
+      @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+    </style>
+  </defs>
+  <rect width="880" height="495" fill="#ece8df"/>
+  <rect width="880" height="495" fill="url(#dots6)"/>
+  <rect x="24" y="24" width="832" height="447" stroke="rgba(20, 20, 19, .14)" stroke-width="1"/>
+  <rect x="472" y="64" width="344" height="367" fill="#e4dfd4" stroke="rgba(20, 20, 19, .14)" stroke-width="1"/>
+  <rect x="64" y="136" width="8" height="8" fill="#b83218"/>
+  <text x="64" y="168" fill="rgba(20, 20, 19, .56)" font-family="'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.16em">PORTFOLIO SYSTEMS</text>
+  <text x="64" y="212" fill="#141413" font-family="Georgia, 'Noto Serif TC', 'Songti TC', serif" font-size="24" font-weight="400">Portfolio Compass · 持倉羅盤</text>
+  <text x="64" y="256" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="16" font-weight="400">本機優先多市場投資組合儀表板</text>
+  <text x="64" y="280" fill="#141413" font-family="Inter, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif" font-size="16" font-weight="400">對照目標配置 · 試算再平衡差額</text>
+  <text x="64" y="320" fill="rgba(20, 20, 19, .56)" font-family="'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.16em">LOCAL-FIRST / REBALANCING</text>
+  <path d="M64 352H128" stroke="rgba(20, 20, 19, .14)" stroke-width="1"/>
+  <path class="seg-a" pathLength="100" d="M644 136A112 112 0 0 1 700 344" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
+  <path class="seg-b" pathLength="100" d="M680 356A112 112 0 0 1 532 244" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
+  <path class="seg-c" pathLength="100" d="M536 220A112 112 0 0 1 628 136" stroke="rgba(20, 20, 19, .14)" stroke-width="1" stroke-linecap="square"/>
+  <circle class="gap-dot" cx="688" cy="352" r="4" fill="#b83218"/>
+</svg>
