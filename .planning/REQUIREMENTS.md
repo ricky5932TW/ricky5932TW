@@ -59,25 +59,25 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| AEST-01 | Pending | Pending |
-| AEST-02 | Pending | Pending |
-| AEST-03 | Pending | Pending |
-| HERO-01 | Pending | Pending |
-| HERO-02 | Pending | Pending |
-| HERO-03 | Pending | Pending |
-| CARD-01 | Pending | Pending |
-| CARD-02 | Pending | Pending |
-| CARD-03 | Pending | Pending |
-| CARD-04 | Pending | Pending |
-| READ-01 | Pending | Pending |
-| READ-02 | Pending | Pending |
-| READ-03 | Pending | Pending |
+| AEST-01 | Phase 1 | Pending |
+| AEST-02 | Phase 1 | Pending |
+| AEST-03 | Phase 1 | Pending |
+| HERO-01 | Phase 1 | Pending |
+| HERO-02 | Phase 1 | Pending |
+| HERO-03 | Phase 1 | Pending |
+| CARD-01 | Phase 2 | Pending |
+| CARD-02 | Phase 2 | Pending |
+| CARD-03 | Phase 3 | Pending |
+| CARD-04 | Phase 2 | Pending |
+| READ-01 | Phase 3 | Pending |
+| READ-02 | Phase 3 | Pending |
+| READ-03 | Phase 3 | Pending |
 
 **Coverage:**
 - v1 requirements: 13 total
-- Mapped to phases: 0
-- Unmapped: 13 ⚠️
+- Mapped to phases: 13
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-12-10*
-*Last updated: 2026-12-10 after initial definition*
+*Last updated: 2026-12-10 after roadmap creation*
