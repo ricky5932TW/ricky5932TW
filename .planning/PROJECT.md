@@ -2,11 +2,11 @@
 
 ## What This Is
 
-CYS（`ricky5932TW`）的 GitHub 個人主頁（Profile README）改版專案，以純 GitHub README 結合自製 SVG 視覺資產，打造「現代極簡產品風」的量化金融與金融產品作品集。整體介面語彙直接以自家產品 Portfolio Compass（持倉羅盤）為視覺模板，透過具微動畫的動態 SVG 預覽卡，分主次展示代表專案與研究方向。
+CYS（`ricky5932TW`）的 GitHub 個人主頁（Profile README）改版專案，以純 GitHub README 結合自製 SVG 視覺資產，打造「現代極簡產品風」的量化金融與金融產品作品集。整體 UI 美學以自家產品 Portfolio Compass（持倉羅盤）為視覺模板（沿用其配色、字體氣質、細線與質感語彙，而非照搬儀表板版面結構），透過具微動畫的動態 SVG 預覽卡，分主次展示代表專案與研究方向。
 
 ## Core Value
 
-在純 GitHub README 的環境限制下，以一致的 Portfolio Compass 極簡編輯室視覺系統與動態 SVG 預覽卡，讓訪客一眼看懂 CYS 在量化研究、投資組合系統與金融產品工程上的代表作品與專業定位。
+在純 GitHub README 的環境限制下，以一致的 Portfolio Compass 極簡 UI 美學與動態 SVG 預覽卡，讓訪客一眼看懂 CYS 在量化研究、投資組合系統與金融產品工程上的代表作品與專業定位。
 
 ## Requirements
 
@@ -16,7 +16,7 @@ CYS（`ricky5932TW`）的 GitHub 個人主頁（Profile README）改版專案，
 
 ### Active
 
-- [ ] 建立對齊 Portfolio Compass 設計系統的視覺規範（紙感淺色／墨韻深色色票、1px 細線邊框、襯線標題與等寬標籤排版、KPI Strip 與表格列結構）
+- [ ] 建立對齊 Portfolio Compass UI 美學的視覺規範（紙感淺色／墨韻深色色票、1px 細線邊框、淡點陣質感、襯線標題與等寬標籤排版、克制留白與高對比氛圍；僅沿用 UI 美學風格，不照搬其儀表板版面結構）
 - [ ] 重繪現代極簡產品風 Hero SVG，取代現有終端風 `assets/terminal-hero.svg`
 - [ ] 為代表專案製作具微動畫的動態 SVG 預覽卡，在純 README 內呈現互動展示質感
 - [ ] 沿用現有專案清單並明確分主次：主力專案（Market Terminal、Portfolio Compass）為主視覺焦點，進行中專案（AI Investing Crew、Game-Theoretic Optimal Loan Pricing）與 Kaggle 個人頁採精簡次要呈現
@@ -32,11 +32,11 @@ CYS（`ricky5932TW`）的 GitHub 個人主頁（Profile README）改版專案，
 ## Context
 
 - **現有專案狀態**：`https://github.com/ricky5932TW/ricky5932TW`，目前包含 `README.md`、`assets/terminal-hero.svg` 與 `.github/`（原有 Snake 工作流）。
-- **Portfolio Compass 介面模板參考**（擷取自 `https://ricky5932tw.github.io/portfolio-compass/` 與 `assets/index-JZ_YRsOt.css`）：
+- **Portfolio Compass UI 美學參考**（擷取自 `https://ricky5932tw.github.io/portfolio-compass/` 與 `assets/index-JZ_YRsOt.css`，僅採用視覺美學，不照搬儀表板元件結構）：
   - **紙感淺色（Paper）**：`--bg: #ece8df`、`--bg-elev: #e4dfd4`、`--ink: #141413`、`--ink-muted: rgba(20, 20, 19, .56)`、`--line: rgba(20, 20, 19, .14)`、`--accent: #b83218`、`--action-buy: #1e4e8c`、`--action-sell: #9c5a14`
   - **墨韻深色（Sumi）**：`--bg: #0c0d0f`、`--bg-elev: #14161a`、`--ink: #efece6`、`--ink-muted: rgba(239, 236, 230, .54)`、`--line: rgba(239, 236, 230, .14)`、`--accent: #df5b38`、`--action-buy: #68a4f0`、`--action-sell: #e29a42`
-  - **字體階層**：標題採襯線體（Georgia / Noto Serif TC，regular 400、緊字距 `-0.02em`）；內文採無襯線體（Inter / Noto Sans TC）；眉標、狀態徽章、指標與表頭採等寬字體（JetBrains Mono / SFMono-Regular，大寫、`letter-spacing: 0.12em–0.16em`、`tabular-nums`）。
-  - **介面結構語彙**：直角 1px 細線邊框（無大圓角與厚重陰影）、淡 6px 點陣背景紋理、編輯室資訊結構（`meta-eyebrow`、`kpi-strip`、`desk-row`、`market-tag`、`desk-action-badge`）。
+  - **字體階層**：標題採襯線體（Georgia / Noto Serif TC，regular 400、緊字距 `-0.02em`）；內文採無襯線體（Inter / Noto Sans TC）；眉標、狀態標籤與數據指標採等寬字體（JetBrains Mono / SFMono-Regular，大寫、`letter-spacing: 0.12em–0.16em`、`tabular-nums`）。
+  - **視覺與質感語彙**：直角 1px 細線邊框（無大圓角與厚重陰影）、淡 6px 點陣背景紋理、克制高留白與編輯室報刊式資訊層次。
 - **展示內容清單（分主次）**：
   - **主力專案**：[Market Terminal](https://github.com/ricky5932TW/market-terminal)（跨資產市場研究與決策終端）、[Portfolio Compass · 持倉羅盤](https://github.com/ricky5932TW/portfolio-compass)（本機優先多市場投資組合儀表板，含 [線上展示](https://ricky5932tw.github.io/portfolio-compass/)）
   - **進行中專案**：AI Investing Crew、Game-Theoretic Optimal Loan Pricing
