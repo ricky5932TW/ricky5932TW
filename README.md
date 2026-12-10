@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/ricky5932TW/ai-investing-crew"><img src="assets/ai-investing-crew-card.svg" alt="AI Investing Crew 預覽卡：進行中 AI 投資研究協作專案" width="100%" /></a></td>
-<td width="50%" valign="top"><a href="#toolbox"><img src="assets/lendrate-card.svg" alt="LendRate 預覽卡：券的價格 — 台股借券最佳掛單利率推論與借貸定價研究，本機優先" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/ricky5932TW/Taiwan-Stock-Market-Short-Selling-Interest-Rate-Calculator"><img src="assets/lendrate-card.svg" alt="LendRate 預覽卡：券的價格 — 台股借券最佳掛單利率推論與借貸定價研究，本機優先" width="100%" /></a></td>
 </tr>
 </table>
 
