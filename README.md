@@ -19,6 +19,10 @@
 
 ## Selected Work
 
+<p><a href="https://github.com/ricky5932TW/market-terminal"><img src="assets/market-terminal-card.svg" alt="Market Terminal 預覽卡：跨資產市場研究與決策終端，整合價格預測、多市場部位管理與總經監控" width="100%" /></a></p>
+
+<p><a href="https://github.com/ricky5932TW/market-terminal">Market Terminal — GitHub repository</a></p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
