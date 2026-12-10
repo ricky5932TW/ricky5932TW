@@ -22,9 +22,12 @@
 
 ## Toolbox
 
-<p><a href="#toolbox"><img src="assets/ai-investing-crew-card.svg" alt="AI Investing Crew 預覽卡：進行中 AI 投資研究協作專案" width="100%" /></a></p>
-
-<p><a href="#toolbox"><img src="assets/lendrate-card.svg" alt="LendRate 預覽卡：券的價格 — 台股借券最佳掛單利率推論與借貸定價研究，本機優先" width="100%" /></a></p>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="#toolbox"><img src="assets/ai-investing-crew-card.svg" alt="AI Investing Crew 預覽卡：進行中 AI 投資研究協作專案" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="#toolbox"><img src="assets/lendrate-card.svg" alt="LendRate 預覽卡：券的價格 — 台股借券最佳掛單利率推論與借貸定價研究，本機優先" width="100%" /></a></td>
+</tr>
+</table>
 
 - ● **Kaggle** — 前往 Kaggle 個人頁，查看競賽紀錄與分析作品。 [kaggle.com/ricky5932](https://www.kaggle.com/ricky5932)
 
