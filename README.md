@@ -31,6 +31,14 @@
 
 <p><a href="#toolbox"><img src="assets/ai-investing-crew-card.svg" alt="AI Investing Crew 預覽卡：進行中 AI 投資研究協作專案" width="100%" /></a></p>
 
+<p><a href="#toolbox"><img src="assets/game-theoretic-loan-pricing-card.svg" alt="Game-Theoretic Optimal Loan Pricing 預覽卡：進行中賽局理論借貸定價研究" width="100%" /></a></p>
+
+<p><a href="#toolbox"><img src="assets/leon888-pangan-card.svg" alt="戲說虎婆_陳倩盤感學習 Skill 預覽卡：籌備中，@leon888 獅公傳奇 李永年盤感學習 Skill" width="100%" /></a></p>
+
+<p><a href="#toolbox"><img src="assets/sbl-rate-calculator-card.svg" alt="股票出借利息計算機預覽卡：籌備中，台股雙向借券最佳掛單利率本地推論系統" width="100%" /></a></p>
+
+- ● **Kaggle** — 前往 Kaggle 個人頁，查看競賽紀錄與分析作品。 [kaggle.com/ricky5932](https://www.kaggle.com/ricky5932)
+
 <table>
   <tr>
     <td width="50%" valign="top">
