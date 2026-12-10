@@ -21,10 +21,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Interactive Project Showcase (Dynamic SVG Cards)
 
-- [ ] **CARD-01**: 訪客可在主頁透過具微動畫的動態 SVG 預覽卡瀏覽主力專案 `Market Terminal`，清楚呈現其定位、核心能力與 repo 連結
-- [ ] **CARD-02**: 訪客可在主頁透過具微動畫的動態 SVG 預覽卡瀏覽主力專案 `Portfolio Compass · 持倉羅盤`，清楚呈現其定位、核心能力、repo 與線上展示連結
+- [x] **CARD-01**: 訪客可在主頁透過具微動畫的動態 SVG 預覽卡瀏覽主力專案 `Market Terminal`，清楚呈現其定位、核心能力與 repo 連結
+- [x] **CARD-02**: 訪客可在主頁透過具微動畫的動態 SVG 預覽卡瀏覽主力專案 `Portfolio Compass · 持倉羅盤`，清楚呈現其定位、核心能力、repo 與線上展示連結
 - [ ] **CARD-03**: 訪客可在次要區塊以精簡一致的極簡視覺樣式瀏覽進行中專案（`AI Investing Crew`、`Game-Theoretic Optimal Loan Pricing`）與 `Kaggle` 個人頁入口，與主力專案形成明確主次層級
-- [ ] **CARD-04**: 每張專案預覽卡皆可點擊直接導向對應 GitHub repository、線上展示頁或 Kaggle 個人頁，且附有有意義的 `alt` 文字
+- [x] **CARD-04**: 每張專案預覽卡皆可點擊直接導向對應 GitHub repository、線上展示頁或 Kaggle 個人頁，且附有有意義的 `alt` 文字
 
 ### README Structure & Cleanup
 
@@ -65,10 +65,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | HERO-01 | Phase 1 | Complete |
 | HERO-02 | Phase 1 | Complete |
 | HERO-03 | Phase 1 | Complete |
-| CARD-01 | Phase 2 | Pending |
-| CARD-02 | Phase 2 | Pending |
+| CARD-01 | Phase 2 | Complete |
+| CARD-02 | Phase 2 | Complete |
 | CARD-03 | Phase 3 | Pending |
-| CARD-04 | Phase 2 | Pending |
+| CARD-04 | Phase 2 | Complete |
 | READ-01 | Phase 3 | Pending |
 | READ-02 | Phase 3 | Pending |
 | READ-03 | Phase 3 | Pending |

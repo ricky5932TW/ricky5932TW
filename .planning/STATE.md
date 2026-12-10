@@ -1,19 +1,19 @@
 ---
 gsd_state_version: "1.0"
-current_phase: 2
-current_phase_name: 主力專案動態 SVG 預覽卡
-status: executing
-stopped_at: Phase 2 context gathered
-last_updated: "2026-12-10T10:36:37.889Z"
+current_phase: 3
+current_phase_name: 次要專案層級、README 重構與 GitHub 渲染驗證
+status: planning
+stopped_at: Phase 2 complete, ready to plan Phase 3
+last_updated: "2026-12-10T10:46:04.726Z"
 last_activity: 2026-12-10
-last_activity_desc: Phase 2 execution started
-state_head: a8b9c9d4817913a41e8374bcb7c95fa9a9f7bbf2
+last_activity_desc: Phase 2 complete, transitioned to Phase 3
+state_head: 05fa9cb164a216da928828a2d2f703a81acd1fc0
 progress:
   total_phases: 3
-  completed_phases: 1
+  completed_phases: 2
   total_plans: 2
-  completed_plans: 1
-  percent: 33
+  completed_plans: 2
+  percent: 67
 ---
 
 # Project State
@@ -23,21 +23,21 @@ progress:
 See: .planning/PROJECT.md (updated 2026-12-10)
 
 **Core value:** 在純 GitHub README 的環境限制下，以一致的 Portfolio Compass 極簡 UI 美學與動態 SVG 預覽卡，讓訪客一眼看懂 CYS 在量化研究、投資組合系統與金融產品工程上的代表作品與專業定位。
-**Current focus:** Phase 2 — 主力專案動態 SVG 預覽卡
+**Current focus:** Phase 3 — 次要專案層級、README 重構與 GitHub 渲染驗證
 
 ## Current Position
 
-Phase: 2 (主力專案動態 SVG 預覽卡) — EXECUTING
-Plan: 1 of 1
-Status: Executing Phase 2
-Last activity: 2026-12-10 — Phase 2 execution started
+Phase: 3 — 次要專案層級、README 重構與 GitHub 渲染驗證
+Plan: Not started
+Status: Ready to plan
+Last activity: 2026-12-10 — Phase 2 complete, transitioned to Phase 3
 
-Progress: [███░░░░░░░] 33%
+Progress: [███████░░░] 67%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
+- Total plans completed: 2
 - Average duration: -
 - Total execution time: 0 hours
 
@@ -46,6 +46,7 @@ Progress: [███░░░░░░░] 33%
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1 | 1 | - | - |
+| 2 | 1 | - | - |
 
 **Recent Trend:**
 - Last 5 plans: -
@@ -64,6 +65,7 @@ Recent decisions affecting current work:
 - [Init]: 重繪極簡 Hero 並移除 Contribution Snake，主力專案與次要專案/Kaggle 採取主次層級呈現
 - [Phase 1]: UI-SPEC tokens 鎖定（Paper `#ece8df`、`#b83218` accent 僅 3 處、frame inset 24px、字體 48/24/16/11px），Phases 2–3 必須重用不得重定義
 - [Phase 1]: Hero 就地覆寫 `assets/terminal-hero.svg` 同路徑（live raw hash 驗證通過）；GitHub sanitizer 會剝除 CTA span style，箭頭降級為預設連結色屬可接受行為
+- [Phase 2]: 預覽卡堆疊全寬、MT 880×560 加權／PC 880×495、統一整卡可點（HTML 包覆）、PC 整卡連線上展示＋卡下 repo 備援（owner ratify）
 
 ### Pending Todos
 
@@ -85,6 +87,6 @@ Items acknowledged and deferred at milestone close, most recent first:
 
 ## Session Continuity
 
-Last session: 2026-12-10T10:32:56.833Z
-Stopped at: Phase 2 context gathered
-Resume file: .planning/phases/02-svg/02-CONTEXT.md
+Last session: 2026-12-10T10:46:00Z
+Stopped at: Phase 2 complete, ready to plan Phase 3
+Resume file: None
