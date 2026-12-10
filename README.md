@@ -27,6 +27,10 @@
 
 <p><a href="https://github.com/ricky5932TW/portfolio-compass">Portfolio Compass · 持倉羅盤 — GitHub repository</a></p>
 
+## Toolbox
+
+<p><a href="#toolbox"><img src="assets/ai-investing-crew-card.svg" alt="AI Investing Crew 預覽卡：進行中 AI 投資研究協作專案" width="100%" /></a></p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
