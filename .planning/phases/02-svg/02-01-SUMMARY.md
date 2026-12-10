@@ -24,7 +24,7 @@ tech-stack:
   added: []
   patterns:
     - "Card skeleton reused from Phase 1 hero: opaque Paper field, dots6 pattern, 1px hairline frame, presentation-attribute font stacks, inline <style> keyframes (draw/pulse), exact prefers-reduced-motion collapse, pathLength=100 normalized draw"
-    - "Trangdividual-D-08 wiring: whole-card click via HTML <a> wrapping width-100% <img> (never SVG-internal links or :hover), plain-text backup link below each card, meaningful alt on every card img"
+    - "D-08 wiring: whole-card click via HTML <a> wrapping width-100% <img> (never SVG-internal links or :hover), plain-text backup link below each card, meaningful alt on every card img"
 
 key-files:
   created:
