@@ -1,19 +1,19 @@
 ---
 gsd_state_version: "1.0"
-current_phase: 1
-current_phase_name: UI 美學基礎與極簡動態 Hero
-status: executing
-stopped_at: Phase 1 UI-SPEC approved
-last_updated: "2026-12-10T10:10:11.137Z"
+current_phase: 2
+current_phase_name: 主力專案動態 SVG 預覽卡
+status: planning
+stopped_at: Phase 1 complete, ready to plan Phase 2
+last_updated: "2026-12-10T10:24:51.029Z"
 last_activity: 2026-12-10
-last_activity_desc: Phase 1 execution started
-state_head: cce6bcb325d68adde36932317a669b4046f0da66
+last_activity_desc: Phase 1 complete, transitioned to Phase 2
+state_head: a172133cc37001506c53f8985f3684e38255ff73
 progress:
   total_phases: 3
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 1
-  completed_plans: 0
-  percent: 0
+  completed_plans: 1
+  percent: 33
 ---
 
 # Project State
@@ -23,21 +23,21 @@ progress:
 See: .planning/PROJECT.md (updated 2026-12-10)
 
 **Core value:** 在純 GitHub README 的環境限制下，以一致的 Portfolio Compass 極簡 UI 美學與動態 SVG 預覽卡，讓訪客一眼看懂 CYS 在量化研究、投資組合系統與金融產品工程上的代表作品與專業定位。
-**Current focus:** Phase 1 — UI 美學基礎與極簡動態 Hero
+**Current focus:** Phase 2 — 主力專案動態 SVG 預覽卡
 
 ## Current Position
 
-Phase: 1 (UI 美學基礎與極簡動態 Hero) — EXECUTING
-Plan: 1 of 1
-Status: Executing Phase 1
-Last activity: 2026-12-10 — Phase 1 execution started
+Phase: 2 — 主力專案動態 SVG 預覽卡
+Plan: Not started
+Status: Ready to plan
+Last activity: 2026-12-10 — Phase 1 complete, transitioned to Phase 2
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [███░░░░░░░] 33%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 0
+- Total plans completed: 1
 - Average duration: -
 - Total execution time: 0 hours
 
@@ -45,7 +45,7 @@ Progress: [░░░░░░░░░░] 0%
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| - | - | - | - |
+| 1 | 1 | - | - |
 
 **Recent Trend:**
 - Last 5 plans: -
@@ -62,6 +62,8 @@ Recent decisions affecting current work:
 
 - [Init]: 採用純 README 動態與 SVG 架構，以 Portfolio Compass UI 美學為視覺模板（僅沿用美學風格，不照搬儀表板版面結構）
 - [Init]: 重繪極簡 Hero 並移除 Contribution Snake，主力專案與次要專案/Kaggle 採取主次層級呈現
+- [Phase 1]: UI-SPEC tokens 鎖定（Paper `#ece8df`、`#b83218` accent 僅 3 處、frame inset 24px、字體 48/24/16/11px），Phases 2–3 必須重用不得重定義
+- [Phase 1]: Hero 就地覆寫 `assets/terminal-hero.svg` 同路徑（live raw hash 驗證通過）；GitHub sanitizer 會剝除 CTA span style，箭頭降級為預設連結色屬可接受行為
 
 ### Pending Todos
 
@@ -83,6 +85,6 @@ Items acknowledged and deferred at milestone close, most recent first:
 
 ## Session Continuity
 
-Last session: 2026-12-10T10:02:24.847Z
-Stopped at: Phase 1 UI-SPEC approved
-Resume file: .planning/phases/01-ui-hero/01-UI-SPEC.md
+Last session: 2026-12-10T10:24:51Z
+Stopped at: Phase 1 complete, ready to plan Phase 2
+Resume file: None

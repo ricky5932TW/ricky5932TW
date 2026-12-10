@@ -9,15 +9,15 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### UI Aesthetic & Design Tokens
 
-- [ ] **AEST-01**: 視覺資產統一沿用 Portfolio Compass 的 UI 美學語彙（Paper 淺色 `#ece8df`／`#141413`／`#b83218` 或 Sumi 深色 `#0c0d0f`／`#efece6`／`#df5b38` 色票、直角 1px 細線邊框、淡 6px 點陣質感、克制留白），僅取其美學風格而不照搬儀表板版面結構
-- [ ] **AEST-02**: 所有自製 SVG 套用一致的字體階層與系統 fallback（襯線標題 `Georgia`/`Noto Serif TC`、無襯線內文 `Inter`/`Noto Sans TC`/`PingFang TC`、等寬大寫眉標與標籤 `JetBrains Mono`/`SFMono-Regular`），確保繁體中文與英文跨平台清晰可讀
-- [ ] **AEST-03**: 所有動態 SVG 皆以純 CSS `@keyframes` 實作克制微動畫，並包含 `@media (prefers-reduced-motion: reduce)` 降級規則以兼顧可讀性與無障礙體驗
+- [x] **AEST-01**: 視覺資產統一沿用 Portfolio Compass 的 UI 美學語彙（Paper 淺色 `#ece8df`／`#141413`／`#b83218` 或 Sumi 深色 `#0c0d0f`／`#efece6`／`#df5b38` 色票、直角 1px 細線邊框、淡 6px 點陣質感、克制留白），僅取其美學風格而不照搬儀表板版面結構
+- [x] **AEST-02**: 所有自製 SVG 套用一致的字體階層與系統 fallback（襯線標題 `Georgia`/`Noto Serif TC`、無襯線內文 `Inter`/`Noto Sans TC`/`PingFang TC`、等寬大寫眉標與標籤 `JetBrains Mono`/`SFMono-Regular`），確保繁體中文與英文跨平台清晰可讀
+- [x] **AEST-03**: 所有動態 SVG 皆以純 CSS `@keyframes` 實作克制微動畫，並包含 `@media (prefers-reduced-motion: reduce)` 降級規則以兼顧可讀性與無障礙體驗
 
 ### Hero Section
 
-- [ ] **HERO-01**: 訪客進入主頁時能看到全新現代極簡產品風 Hero SVG，完整取代現有終端風 `assets/terminal-hero.svg`
-- [ ] **HERO-02**: Hero SVG 清晰呈現 CYS 身份識別、核心領域定位（量化研究 × 投資組合系統 × 金融產品工程）與微妙的動態視覺焦點
-- [ ] **HERO-03**: Hero SVG 在桌面與行動版 GitHub Profile 寬度下維持清晰比例與對比度，無文字裁切或過小難以辨識的問題
+- [x] **HERO-01**: 訪客進入主頁時能看到全新現代極簡產品風 Hero SVG，完整取代現有終端風 `assets/terminal-hero.svg`
+- [x] **HERO-02**: Hero SVG 清晰呈現 CYS 身份識別、核心領域定位（量化研究 × 投資組合系統 × 金融產品工程）與微妙的動態視覺焦點
+- [x] **HERO-03**: Hero SVG 在桌面與行動版 GitHub Profile 寬度下維持清晰比例與對比度，無文字裁切或過小難以辨識的問題
 
 ### Interactive Project Showcase (Dynamic SVG Cards)
 
@@ -59,12 +59,12 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| AEST-01 | Phase 1 | Pending |
-| AEST-02 | Phase 1 | Pending |
-| AEST-03 | Phase 1 | Pending |
-| HERO-01 | Phase 1 | Pending |
-| HERO-02 | Phase 1 | Pending |
-| HERO-03 | Phase 1 | Pending |
+| AEST-01 | Phase 1 | Complete |
+| AEST-02 | Phase 1 | Complete |
+| AEST-03 | Phase 1 | Complete |
+| HERO-01 | Phase 1 | Complete |
+| HERO-02 | Phase 1 | Complete |
+| HERO-03 | Phase 1 | Complete |
 | CARD-01 | Phase 2 | Pending |
 | CARD-02 | Phase 2 | Pending |
 | CARD-03 | Phase 3 | Pending |

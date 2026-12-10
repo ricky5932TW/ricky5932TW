@@ -12,12 +12,11 @@ CYS（`ricky5932TW`）的 GitHub 個人主頁（Profile README）改版專案，
 
 ### Validated
 
-(None yet — ship to validate)
+- ✓ 建立對齊 Portfolio Compass UI 美學的視覺規範（紙感淺色／墨韻深色色票、1px 細線邊框、淡點陣質感、襯線標題與等寬標籤排版、克制留白與高對比氛圍；僅沿用 UI 美學風格，不照搬其儀表板版面結構）— Phase 1（UI-SPEC tokens 鎖定，frame inset 24px）
+- ✓ 重繪現代極簡產品風 Hero SVG，取代現有終端風 `assets/terminal-hero.svg` — Phase 1（就地覆寫同路徑，live profile 驗證通過）
 
 ### Active
 
-- [ ] 建立對齊 Portfolio Compass UI 美學的視覺規範（紙感淺色／墨韻深色色票、1px 細線邊框、淡點陣質感、襯線標題與等寬標籤排版、克制留白與高對比氛圍；僅沿用 UI 美學風格，不照搬其儀表板版面結構）
-- [ ] 重繪現代極簡產品風 Hero SVG，取代現有終端風 `assets/terminal-hero.svg`
 - [ ] 為代表專案製作具微動畫的動態 SVG 預覽卡，在純 README 內呈現互動展示質感
 - [ ] 沿用現有專案清單並明確分主次：主力專案（Market Terminal、Portfolio Compass）為主視覺焦點，進行中專案（AI Investing Crew、Game-Theoretic Optimal Loan Pricing）與 Kaggle 個人頁採精簡次要呈現
 - [ ] 重構 `README.md` 整體排版，移除 Contribution Snake 區塊與多餘徽章雜訊，聚焦個人定位、代表專案與聯絡入口
@@ -52,10 +51,11 @@ CYS（`ricky5932TW`）的 GitHub 個人主頁（Profile README）改版專案，
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| 採用「純 README 動態與 SVG」架構 | 保持 GitHub Profile 零外部維運成本，直接透過動態 SVG 展現互動感 | — Pending |
-| 以 Portfolio Compass 作為視覺模板 | 延續自家代表產品的編輯室極簡金融美學，建立統一品牌辨識度 | — Pending |
-| 重繪極簡 Hero 並移除 Contribution Snake | 轉向現代極簡產品風，避免視覺分散並聚焦於代表專案 | — Pending |
+| 採用「純 README 動態與 SVG」架構 | 保持 GitHub Profile 零外部維運成本，直接透過動態 SVG 展現互動感 | ✓ Good — Phase 1 Hero live 驗證通過 |
+| 以 Portfolio Compass 作為視覺模板 | 延續自家代表產品的編輯室極簡金融美學，建立統一品牌辨識度 | ✓ Good — Phase 1 tokens 鎖定並套用 |
+| 重繪極簡 Hero 並移除 Contribution Snake | 轉向現代極簡產品風，避免視覺分散並聚焦於代表專案 | ⚠️ Revisit — Hero 已交付驗證；Snake 移除待 Phase 3 |
 | 沿用現有專案清單並區分主次層級 | 突出已完成的主力產品，同時保留進行中專案與 Kaggle 的完整脈絡 | — Pending |
+| Hero 就地覆寫 `assets/terminal-hero.svg`（同路徑不改名） | raw `max-age=300` + ETag 使同路徑更新即可生效，零 `src` 變更與快取破壞 | ✓ Good — Phase 1 live raw hash 驗證一致 |
 
 ## Evolution
 
@@ -75,4 +75,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-12-10 after initialization*
+*Last updated: 2026-12-10 after Phase 1*
